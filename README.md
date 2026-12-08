@@ -16,12 +16,23 @@ project-memory-skill/
     └── history.md
 ```
 
-## Installation (Global Skill via Symlink on Windows)
+## Installation (Global Skill via Symlink)
 
-Link this repository into `~/.agents/skills/project-memory` (PowerShell):
+Link this repository into `~/.agents/skills/project-memory`:
+
+### Windows (PowerShell)
 
 ```powershell
 New-Item -ItemType Junction -Path "$env:USERPROFILE\.agents\skills\project-memory" -Target "C:\folders\projects\MYSKILLS\project-memory-skill"
+```
+
+### Linux / macOS (Shell)
+
+Run from the repository root:
+
+```sh
+mkdir -p "$HOME/.agents/skills"
+ln -sfn "$(pwd)" "$HOME/.agents/skills/project-memory"
 ```
 
 ## Usage
